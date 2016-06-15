@@ -69,4 +69,17 @@ public class Config {
 }
 ```
 
-   
+Build the project and execute `example-java` project with `-javaagent` parameter
+
+```
+> gradle build
+... (gradle build result)
+> java -javaagent:agent/build/libs/agent.jar -jar example-java/build/libs/example-java.jar
+sleep for 100 ms
+Method com.github.yafithekid.project_y.example_java.Main#main executed in 101ms
+```
+
+If you see `example-java\src\main\java\com\github\yafithekid\project_y\example_java\Main.java`, the code only prints "sleep for 100 ms". The Javaagent modifies the bytecode such that the `main` method can print the class name, method name, and the execution time.
+
+This concludes how to run the Java agent
+
