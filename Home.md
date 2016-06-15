@@ -1,1 +1,1 @@
-Welcome to the project-y wiki!
+Please read the [README](https://github.com/yafithekid/project-y) section
